@@ -51,7 +51,7 @@ describe('rendering', () => {
         });
 
         expect(videoOf(wrapper).style.objectFit).toBe('contain');
-        expect(videoOf(wrapper).style.objectPosition).toBe('top');
+        expect(videoOf(wrapper).style.objectPosition).toBe('center top');
         expect(wrapper.find('.video-buffering').element.style.backgroundSize).toBe('contain');
         expect(wrapper.find('.video-buffering').element.style.backgroundPosition).toBe('center top');
     });

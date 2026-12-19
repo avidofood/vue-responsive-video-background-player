@@ -2,6 +2,13 @@
 
 This file lists the changes of version 2.x (Vue 3). Version 1.x (Vue 2) is on the `1x` branch.
 
+## Unreleased
+
+### Changed
+
+- Development and releases now use Node.js 26 by default.
+- We updated the development dependencies, including TypeScript 7 and jsdom 31. The test tools now use editorconfig 4 and glob 15 to fix security issues.
+
 ## 2.6.0
 
 All new options are off by default. Without them, the component works as in 2.5.1.
